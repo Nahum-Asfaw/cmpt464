@@ -1,0 +1,15 @@
+- ask alfredosause if our other member has reached out to him; if not
+- I'll email him and give him the link to the repo and server
+- Need to make a github repo on DEC2, but i don't have anything to add
+so far
+
+- Because we obv can't beat a published method, we should
+choose a parametric representation that has a classical 
+(no neuralization) algorithm for our baseline, thought it seems
+they all have some kind of classical implementation
+- so we can then develop a simple nerual network using pytorch (idk)
+- metrics should be easy enough (we need 2, so IoU for volumes and
+L2 distance are already in torch)
+- report + slides will come after
+
+- Do immediately at home!!!

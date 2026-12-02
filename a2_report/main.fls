@@ -325,6 +325,12 @@ INPUT /home/nahum/.miktex/texmfs/install/tex/latex/epstopdf-pkg/epstopdf-base.st
 INPUT /home/nahum/.miktex/texmfs/install/tex/latex/00miktex/epstopdf-sys.cfg
 INPUT /home/nahum/.miktex/texmfs/install/tex/latex/00miktex/epstopdf-sys.cfg
 INPUT /home/nahum/.miktex/texmfs/install/tex/latex/00miktex/epstopdf-sys.cfg
+INPUT ./main.out
+INPUT ./main.out
+INPUT main.out
+INPUT main.out
+INPUT ./main.out
+INPUT ./main.out
 OUTPUT main.out
 OUTPUT main.pdf
 INPUT /home/nahum/.miktex/texmfs/install/fonts/tfm/public/cm/cmr17.tfm
