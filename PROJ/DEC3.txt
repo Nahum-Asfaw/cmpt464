@@ -13,3 +13,10 @@ L2 distance are already in torch)
 - report + slides will come after
 
 - Do immediately at home!!!
+- ... do by 5:00pm
+- ... do by thurs
+
+- I've gotten EMS-superquadric_fitting to work with our input files, and since
+- I like superquads asthetically, I think we should explore them as our primitive.
+- I'm not sure about superquadric_fitting as the baseline, I feel like the baseline
+- needs to come from our implementation as an adaptation of a simple procedure.
